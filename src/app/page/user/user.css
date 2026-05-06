@@ -1,0 +1,15 @@
+.content-header {
+    padding: 15px 20px;
+    background: #f4f6f9;
+    border-bottom: 1px solid #ddd;
+}
+
+.content-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.breadcrumb {
+    background: transparent;
+    margin-bottom: 0;
+}

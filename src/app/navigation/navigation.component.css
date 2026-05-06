@@ -1,0 +1,137 @@
+.sidenav-container {
+    height: 100%;
+}
+
+.sidenav {
+    width: 200px;
+}
+
+.sidenav .mat-toolbar {
+    background: inherit;
+}
+
+.mat-toolbar.mat-primary {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+
+/* Hakikisha page yote ina full height */
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+
+/* Container ichukue screen yote */
+
+.sidenav-container {
+    height: 100vh;
+}
+
+
+/* Content ijaze space iliyobaki */
+
+mat-sidenav-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+mat-sidenav-content>div {
+    flex: 1;
+    overflow: auto;
+}
+
+.content {
+    padding: 20px;
+}
+
+
+/* Default menu item */
+
+mat-nav-list a {
+    margin: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+
+/* Hover effect */
+
+mat-nav-list a:hover {
+    background: #e3f2fd;
+    transform: translateX(5px);
+    color: #1976d2;
+}
+
+
+/* Active route */
+
+.active-link {
+    background: #1976d2 !important;
+    color: white !important;
+    border-radius: 8px;
+}
+
+
+/* Remove underline */
+
+mat-nav-list a {
+    text-decoration: none;
+}
+
+.sidenav {
+    background: #ffffff;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.toolbar {
+    position: sticky;
+    top: 0;
+}
+
+
+/* push items to right */
+
+.spacer {
+    flex: 1;
+}
+
+
+/* title style */
+
+
+/* TITLE ijaze space yote */
+
+.title {
+    font-weight: bold;
+    font-size: 18px;
+    background: #f0f0f0;
+    padding: 12px;
+    border-radius: 4px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* nav labels */
+
+.nav-item {
+    margin: 0 12px;
+    cursor: pointer;
+    font-size: 14px;
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
